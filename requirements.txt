@@ -1,0 +1,11 @@
+# Projet CNN EuroSAT : dépendances
+torch>=2.2
+torchvision>=0.17
+numpy
+pandas
+matplotlib
+scikit-learn
+tqdm
+tensorboard
+ipykernel        # pour que VS Code puisse utiliser le venv comme noyau Jupyter
+ipywidgets       # barres de progression tqdm dans le notebook
